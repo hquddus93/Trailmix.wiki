@@ -11,7 +11,7 @@
 * `Users` can search for `videos` by `genre`
 
 **4. Search (2 days)**
-* A user can search for trailers by `genre`/title/`director`
+* `Users` can search for trailers by `genre`/title/`director`
 * A successful search returns all `videos` matching the criteria input in the search bar
 
 **5. MyList (1 day)**
