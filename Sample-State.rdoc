@@ -52,6 +52,7 @@
       9 : {
         id: 9
         name: Bun Tree Hill
+        plot: "Just some early 2000s drama with a side of carbs"
         video_ids: [4]
       }
    },
