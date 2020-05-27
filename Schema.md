@@ -5,13 +5,13 @@
 |---|---|---|
 | id | integer  | not null, primary key  |
 | email  | string | not null, indexed, unique |
+| previous_views_id  | integer | indexed, unique |
 | session_token | string | not null, unique  |
 | password_digest  | string |  not null, unique |
 | username  |  string | not null  |
-| my_list_id | integer  | indexed, unique  |
-* my_list_id references my_list
-* index on my_list_id
+
 * index on email
+* index on previous_views_id
 
 
 # Videos
@@ -22,14 +22,12 @@
 | url | string | not null, unique  |
 | description  | string |  not null, unique |
 | rating  | integer | not null  |
-| director_id  |  string | indexed, not null  |
+| director_name  |  string | not null  |
 | year | integer | not null |
-| my_list_id | integer  | indexed |
+| show_id | integer | indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* index on director_id
-* index on my_list_id
-
+*index on show_id
 
 # Genre 
 | column name  |  type  |  details |
@@ -52,12 +50,22 @@
 | updated_at | datetime | not null |
 * index on [:user_id, :video_id]
 
-# Directors 
+# Shows 
 | column name  |  type  |  details |
 |---|---|---|
 | id | integer  | not null, primary key  |
-| video_id | integer | not null, indexed, unique |
 | name  | string | not null, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* index on video_id
+
+# Previous_Views 
+| column name  |  type  |  details |
+|---|---|---|
+| id | integer  | not null, primary key  |
+| video_id  | integer | not null, unique |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+*index on video_id
+
+
