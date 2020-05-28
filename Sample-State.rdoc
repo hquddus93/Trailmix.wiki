@@ -26,7 +26,7 @@
         directorName: "Joe Pytka"
         year: 1996
         genreIds: [3, 8]
-        showName: null
+        seasonId: null
       },
       7 : {
         id: 7
@@ -37,7 +37,7 @@
         directorName: "Mark Schwahn"
         year: 2003 
         genreIds: [8]
-        showId: 9
+        seasonId: 1
       }
     },
 
@@ -58,6 +58,13 @@
         id: 9
         name: "Bun Tree Hill"
         plot: "Just some early 2000s drama with a side of carbs"
+        videoIds: [4]
+      }
+     seasons : {
+      1 : {
+        id: 1
+        number: 1
+        show_id: 9
         videoIds: [4]
       }
    },
