@@ -6,7 +6,8 @@
 * `Users` can view `videos` displayed on TrailMix site or in fullscreen
 * `Users` can add/delete `videos` to `MyList`
 * `Users` can have `previous_views` to indicate `videos` that have been previously viewed
-* `Videos` can belong to `shows`
+* `Videos` can belong to `seasons`
+* `Seasons` belong to `shows`
 
 **3. Genre (06/08/20, days)**
 * `Videos` are displayed sorted by `genre`
