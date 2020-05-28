@@ -24,10 +24,10 @@
 | rating  | integer | not null  |
 | director_name  |  string | not null  |
 | year | integer | not null |
-| show_id | integer | indexed |
+| season_id | integer | indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-*index on show_id
+*index on season_id
 
 # Genre 
 | column name  |  type  |  details |
@@ -68,5 +68,15 @@
 | updated_at | datetime | not null |
 
 *index on video_id
+
+
+# Seasons
+| column name  |  type  |  details |
+|---|---|---|
+| id | integer  | not null, primary key  |
+| number  | integer | not null |
+| show_id  | integer | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 
