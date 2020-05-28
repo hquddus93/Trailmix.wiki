@@ -3,25 +3,29 @@
     users : {
       1 : {
         id: 1
-        username: Shaquille Oatmeal
+        username: "Shaquille Oatmeal"
         previousViewVideoIds: [4]
+        myListId: 1
+
       },
       2 : {
         id: 2
-        username: Bread Pitt
+        username: "Bread Pitt"
         previousViewVideoIds: [4, 7]
+        myListId: 2
       }
     },
 
     videos : {
       4 : {
         id: 4
-        title: Space Jam
-        videoUrl: www.youtube.com/spacejam
+        title: "Space Jam"
+        videoUrl: "www.youtube.com/spacejam"
         description: "a breakfast that is out of this world"
         rating: 6.4
-        directorName: Joe Pytka
+        directorName: "Joe Pytka"
         year: 1996
+        genreIds: [3, 8]
         showName: null
       },
       7 : {
@@ -30,8 +34,9 @@
         videoUrl: www.youtube.com/bth
         description: "If you can't take the heat get out of the oven"
         rating: 7.6
-        directorName: Mark Schwahn
+        directorName: "Mark Schwahn"
         year: 2003 
+        genreIds: [8]
         showId: 9
       }
     },
@@ -39,19 +44,19 @@
     genres : {
       3 : {
         id: 3
-        name: comedy
+        name: "comedy"
         videoIds: [4, 7]
       },
       8 : {
         id: 8
-        name: drama
+        name: "drama"
         videoIds: [4]
       }
     },
      show : {
       9 : {
         id: 9
-        name: Bun Tree Hill
+        name: "Bun Tree Hill"
         plot: "Just some early 2000s drama with a side of carbs"
         videoIds: [4]
       }
