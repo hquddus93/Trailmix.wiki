@@ -62,7 +62,7 @@
 | column name  |  type  |  details |
 |---|---|---|
 | id | integer  | not null, primary key  |
-| video_id  | integer | not null, unique |
+| video_id  | integer | indexed, unique |
 | user_id  | integer | indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
