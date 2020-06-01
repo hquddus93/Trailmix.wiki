@@ -5,13 +5,12 @@
 |---|---|---|
 | id | integer  | not null, primary key  |
 | email  | string | not null, indexed, unique |
-| previous_views_id  | integer | indexed, unique |
 | session_token | string | not null, unique  |
 | password_digest  | string |  not null, unique |
 | username  |  string | not null  |
 
 * index on email
-* index on previous_views_id
+
 
 
 # Videos
@@ -64,10 +63,11 @@
 |---|---|---|
 | id | integer  | not null, primary key  |
 | video_id  | integer | not null, unique |
+| user_id  | integer | indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-*index on video_id
+* index on [:user_id, :video_id]
 
 
 # Seasons
@@ -79,6 +79,6 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-*index on show_id
+*index on [show_id, number]
 
 
